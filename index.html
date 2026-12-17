@@ -9,7 +9,11 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lidinara Duarte | Advocacia">
 <meta property="og:description" content="Advocacia criminal e advocacia para empresas, em Fortaleza.">
-<!-- og:image precisa de endereço completo: entra quando o domínio da página estiver definido -->
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://lidinaraduarte.com.br/">
+<meta property="og:image" content="https://lidinaraduarte.com.br/foto-lidinara.jpg">
+<meta property="og:image:width" content="1066">
+<meta property="og:image:height" content="1600">
 <link rel="icon" href="logo-ouro.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,6 +39,9 @@
   .lead{font-size:13px;line-height:1.55;font-weight:300;color:#EDE8E0;margin-bottom:16px}
   .fio{height:1px;width:44px;background:linear-gradient(90deg,#7A5F2E,var(--ouro));margin-bottom:16px}
   .areas{font-size:9.5px;letter-spacing:1.3px;text-transform:uppercase;font-weight:400;color:#D9D2C6;line-height:1.7;text-wrap:balance}
+  .areas span{white-space:nowrap}
+  @media (max-width:365px){.areas{letter-spacing:.9px}}
+  @media (max-width:345px){.areas span{display:block}.areas .sep{display:none}}
   .rod{margin-top:22px;font-size:10px;line-height:1.5;color:#A79F93;font-weight:300;letter-spacing:.3px}
 
   /* barra fixa embaixo */
@@ -56,7 +63,7 @@
     <h1>Lidinara Duarte</h1>
     <p class="lead">Advocacia criminal e advocacia para empresas, em Fortaleza.</p>
     <div class="fio"></div>
-    <p class="areas">Trabalhista · Contratos · Tributário · Criminal</p>
+    <p class="areas"><span>Trabalhista · Contratos</span><span class="sep"> · </span><span>Tributário · Criminal</span></p>
     <p class="rod">Lidinara Duarte · OAB/CE 44.238 · Conteúdo de caráter informativo</p>
   </main>
 
